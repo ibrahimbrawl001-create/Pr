@@ -1992,3 +1992,4 @@ proxy.proxiware.com:1337:user-EIIgis00oYIo-network-eco-sid-40066818-ttl-60:Ag9XN
 proxy.proxiware.com:1337:user-EIIgis00oYIo-network-eco-sid-49169154-ttl-60:Ag9XN6tXvqcE
 proxy.proxiware.com:1337:user-EIIgis00oYIo-network-eco-sid-47394999-ttl-60:Ag9XN6tXvqcE
 proxy.proxiware.com:1337:user-EIIgis00oYIo-network-eco-sid-5117747-ttl-60:Ag9XN6tXvqcE
+proxy.proxiware.com:1337:user-EIIgis00oYIo-network-eco:Ag9XN6tXvqcE
